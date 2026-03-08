@@ -1,0 +1,10 @@
+undetected-chromedriver
+selenium
+Pillow
+pystray
+python-dotenv
+requests
+matplotlib
+google-generativeai
+feedparser
+
